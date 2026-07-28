@@ -13,4 +13,4 @@ explain the logic behind props, state, and interactivity.
 While reviewing StudentCard.jsx, I noticed it calls React.useState() but never imports React anywhere in the file. As written, this would throw a "React is not defined" error when actually run. I left the code unchanged as instructed and documented this in a comment at the top of the file instead of fixing it.
 
 ## Screenshot
-(Add a screenshot of the running component with your comments visible in the code editor)
+<img width="1100" height="990" alt="Screenshot 2026-07-27 174217" src="https://github.com/user-attachments/assets/40ea667b-c5a0-42e5-a83b-03dd6676495b" />
